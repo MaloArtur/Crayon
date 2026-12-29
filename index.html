@@ -47,6 +47,191 @@
       </div>
     </div>
 
+    <section class="section">
+      <h2>Comment ça fonctionne ?</h2>
+      <div class="steps">
+        <div class="card step">
+          <span class="step-num step-1">1</span>
+          <h3>Résolvez la grille</h3>
+          <p>Enchaînez les mots rapidement pour faire grimper votre score et déclencher des multiplicateurs.</p>
+        </div>
+        <div class="card step">
+          <span class="step-num step-2">2</span>
+          <h3>Dosez la prise de risque</h3>
+          <p>Chaque partie met votre sang-froid à l'épreuve : poussez votre série plus loin ou sécurisez vos gains avant l'erreur.</p>
+        </div>
+        <div class="card step">
+          <span class="step-num step-3">3</span>
+          <h3>Progressez durablement</h3>
+          <p>Débloquez des améliorations et thèmes au Kiosque, et enrichissez votre Codex avec les mots rares rencontrés.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Aperçu du jeu</h2>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="assets/screen-grille.png" alt="Une grille de mots croisés en cours dans Crayon" loading="lazy">
+          <figcaption><strong>La grille</strong> — Des parties rapides et tendues</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screen-kiosque.png" alt="L'écran du Kiosque dans Crayon" loading="lazy">
+          <figcaption><strong>Le Kiosque</strong> — Améliorations durables et cosmétiques</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screen-codex.png" alt="Le Codex des mots rares dans Crayon" loading="lazy">
+          <figcaption><strong>Le Codex</strong> — Votre collection de mots rares</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Essayez une mini-grille</h2>
+      <p class="meta">Un petit avant-goût de 4×4 directement sur la page (sans accents).</p>
+
+      <div class="card mini-game">
+        <div class="cw-board" role="grid" aria-label="Mini-grille de mots croisés Crayon">
+          <!-- En-têtes colonnes -->
+          <span class="cw-label"></span>
+          <span class="cw-label">A</span>
+          <span class="cw-label">B</span>
+          <span class="cw-label">C</span>
+          <span class="cw-label">D</span>
+
+          <!-- Ligne 1 : # C L E -->
+          <span class="cw-label">1</span>
+          <div class="cw-block" aria-hidden="true"></div>
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="0" data-col="1" data-answer="C" aria-label="Ligne 1, colonne B">
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="0" data-col="2" data-answer="L" aria-label="Ligne 1, colonne C">
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="0" data-col="3" data-answer="E" aria-label="Ligne 1, colonne D">
+
+          <!-- Ligne 2 : T A I T -->
+          <span class="cw-label">2</span>
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="1" data-col="0" data-answer="T" aria-label="Ligne 2, colonne A">
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="1" data-col="1" data-answer="A" aria-label="Ligne 2, colonne B">
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="1" data-col="2" data-answer="I" aria-label="Ligne 2, colonne C">
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="1" data-col="3" data-answer="T" aria-label="Ligne 2, colonne D">
+
+          <!-- Ligne 3 : O S E E -->
+          <span class="cw-label">3</span>
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="2" data-col="0" data-answer="O" aria-label="Ligne 3, colonne A">
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="2" data-col="1" data-answer="S" aria-label="Ligne 3, colonne B">
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="2" data-col="2" data-answer="E" aria-label="Ligne 3, colonne C">
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="2" data-col="3" data-answer="E" aria-label="Ligne 3, colonne D">
+
+          <!-- Ligne 4 : P E U # -->
+          <span class="cw-label">4</span>
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="3" data-col="0" data-answer="P" aria-label="Ligne 4, colonne A">
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="3" data-col="1" data-answer="E" aria-label="Ligne 4, colonne B">
+          <input class="cw-cell" type="text" maxlength="1" autocomplete="off" autocapitalize="characters" data-row="3" data-col="2" data-answer="U" aria-label="Ligne 4, colonne C">
+          <div class="cw-block" aria-hidden="true"></div>
+        </div>
+
+        <div class="cw-clues">
+          <div>
+            <h3>Horizontalement</h3>
+            <ul>
+              <li><strong>1.</strong> Solution d'une énigme</li>
+              <li><strong>2.</strong> Garde le silence</li>
+              <li><strong>3.</strong> Audacieuse, risquée</li>
+              <li><strong>4.</strong> En faible quantité</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Verticalement</h3>
+            <ul>
+              <li><strong>A.</strong> Signal de départ d'un contre-la-montre</li>
+              <li><strong>B.</strong> Un carré de la grille</li>
+              <li><strong>C.</strong> Endroit précis</li>
+              <li><strong>D.</strong> Saison ensoleillée</li>
+            </ul>
+          </div>
+          <div class="cw-actions">
+            <button type="button" class="btn-secondary" id="cw-check">Vérifier</button>
+            <button type="button" class="btn-secondary" id="cw-reset">Effacer</button>
+          </div>
+          <p class="cw-status" id="cw-status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      (() => {
+        const cells = Array.from(document.querySelectorAll('.cw-cell'));
+        const status = document.getElementById('cw-status');
+        const normalize = (str) =>
+          str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-zA-Z]/g, '').toUpperCase().slice(-1);
+
+        const getCell = (r, c) => document.querySelector(`.cw-cell[data-row="${r}"][data-col="${c}"]`);
+
+        const checkSolved = (showErrors = false) => {
+          let filled = 0;
+          let correct = 0;
+          cells.forEach((cell) => {
+            cell.classList.remove('is-ok', 'is-err');
+            if (cell.value) {
+              filled++;
+              if (cell.value === cell.dataset.answer) {
+                correct++;
+                if (showErrors) cell.classList.add('is-ok');
+              } else if (showErrors) {
+                cell.classList.add('is-err');
+              }
+            }
+          });
+          if (correct === cells.length) {
+            cells.forEach((cell) => cell.classList.add('is-ok'));
+            status.textContent = 'Bravo ! Mini-grille résolue.';
+          } else if (showErrors) {
+            status.textContent = filled === 0
+              ? 'Remplissez quelques cases avant de vérifier.'
+              : `${correct} / ${cells.length} lettres justes.`;
+          } else if (filled === cells.length) {
+            status.textContent = 'Presque ! Il reste au moins une lettre à corriger.';
+          } else {
+            status.textContent = '';
+          }
+        };
+
+        cells.forEach((cell, idx) => {
+          cell.addEventListener('input', () => {
+            cell.value = normalize(cell.value);
+            cell.classList.remove('is-ok', 'is-err');
+            if (cell.value && idx < cells.length - 1) cells[idx + 1].focus();
+            checkSolved(false);
+          });
+
+          cell.addEventListener('keydown', (e) => {
+            const r = Number(cell.dataset.row);
+            const c = Number(cell.dataset.col);
+            if (e.key === 'Backspace' && !cell.value && idx > 0) {
+              cells[idx - 1].focus();
+            } else if (e.key === 'ArrowRight') {
+              getCell(r, c + 1)?.focus();
+            } else if (e.key === 'ArrowLeft') {
+              getCell(r, c - 1)?.focus();
+            } else if (e.key === 'ArrowDown') {
+              getCell(r + 1, c)?.focus();
+            } else if (e.key === 'ArrowUp') {
+              getCell(r - 1, c)?.focus();
+            }
+          });
+        });
+
+        document.getElementById('cw-check').addEventListener('click', () => checkSolved(true));
+        document.getElementById('cw-reset').addEventListener('click', () => {
+          cells.forEach((cell) => {
+            cell.value = '';
+            cell.classList.remove('is-ok', 'is-err');
+          });
+          status.textContent = '';
+          cells[0].focus();
+        });
+      })();
+    </script>
+
+    
     <div class="callout">
       <strong>Actuellement en bêta privée sur TestFlight.</strong><br>
       Une question ou un souci en cours de partie ? Rendez-vous sur la page d'assistance.
