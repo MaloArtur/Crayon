@@ -13,22 +13,22 @@
   <link rel="apple-touch-icon" href="assets/icon.png">
 
   <!-- Couleur de barre Safari en mode clair et sombre -->
-  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)">
 
   <!-- Open Graph (aperçu enrichi sur WhatsApp, Messages, LinkedIn, Bluesky...) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Crayon">
-  <meta property="og:title" content="Crayon — Des mots croisés à la sauce rogue-like">
+  <meta property="og:title" content="Crayon – Des mots croisés à la sauce rogue-like">
   <meta property="og:description" content="Quatre modes de jeu, une grille thématique chaque jour, un Kiosque et un Codex. Entièrement en français sur iPhone, iPad et Mac.">
   <meta property="og:url" content="https://maloartur.github.io/Crayon/">
   <meta property="og:image" content="https://maloartur.github.io/Crayon/assets/banner.jpg">
-  <meta property="og:image:alt" content="Crayon — Mots croisés et rogue-like">
+  <meta property="og:image:alt" content="Crayon – Mots croisés et rogue-like">
 
   <!-- Carte de partage grand format (X / Twitter, Discord, etc.) -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Crayon — Des mots croisés à la sauce rogue-like">
+  <meta name="twitter:title" content="Crayon – Des mots croisés à la sauce rogue-like">
   <meta name="twitter:description" content="Quatre modes de jeu, une grille thématique chaque jour, un Kiosque et un Codex. Entièrement en français sur iPhone, iPad et Mac.">
   <meta name="twitter:image" content="https://maloartur.github.io/Crayon/assets/banner.jpg">
 
@@ -43,7 +43,7 @@
   <span>Crayon</span>
 </a>
 <nav>
-  <a href="./">Accueil</a>
+  <a href="./"aria-current="page">Accueil</a>
   <a href="support.html">Assistance</a>
   <a href="confidentialite.html">Confidentialité</a>
 </nav>
@@ -52,7 +52,7 @@
   </header>
 
   <main>
-    <img class="banner" src="assets/banner.jpg" alt="Crayon — Mots croisés et rogue-like">
+    <img class="banner" src="assets/banner.jpg" alt="Crayon – Mots croisés et rogue-like">
 
 <section class="hero">
       <h1>Des mots croisés à la sauce rogue-like</h1>
@@ -70,7 +70,7 @@
       <!-- À décommenter le jour de la sortie (et retirer le bloc .cta-row ci-dessus) :
       <div class="cta-row">
         <a class="appstore-badge" href="LIEN_APP_STORE" target="_blank" rel="noopener">
-          <img src="assets/badge-appstore-fr.svg" alt="Télécharger dans l’App Store">
+          <img src="assets/badge-appstore-fr.svg" alt="Télécharger dans l'App Store">
         </a>
         <a class="btn-secondary" href="#mini-grille">Essayer la mini-grille</a>
       </div>
@@ -128,15 +128,15 @@
       <div class="gallery">
         <figure class="shot">
           <img src="assets/screen-grille.png" alt="Une grille de mots croisés en cours dans Crayon" loading="lazy">
-          <figcaption><strong>La grille</strong> — Des parties rapides et tendues</figcaption>
+          <figcaption><strong>La grille</strong> – Des parties rapides et tendues</figcaption>
         </figure>
         <figure class="shot">
           <img src="assets/screen-kiosque.png" alt="L'écran du Kiosque dans Crayon" loading="lazy">
-          <figcaption><strong>Le Kiosque</strong> — Améliorations durables et cosmétiques</figcaption>
+          <figcaption><strong>Le Kiosque</strong> – Améliorations durables et cosmétiques</figcaption>
         </figure>
         <figure class="shot">
           <img src="assets/screen-codex.png" alt="Le Codex des mots rares dans Crayon" loading="lazy">
-          <figcaption><strong>Le Codex</strong> — Votre collection de mots rares</figcaption>
+          <figcaption><strong>Le Codex</strong> – Votre collection de mots rares</figcaption>
         </figure>
       </div>
     </section>
@@ -146,7 +146,7 @@
       <p class="meta">Un petit avant-goût de 4×4 directement sur la page (sans accents).</p>
 
       <div class="card mini-game">
-        <div class="cw-board" role="grid" aria-label="Mini-grille de mots croisés Crayon">
+        <div class="cw-board" role="group" aria-label="Mini-grille de mots croisés Crayon">
           <!-- En-têtes colonnes -->
           <span class="cw-label"></span>
           <span class="cw-label">A</span>
@@ -292,7 +292,7 @@
       Vous voulez découvrir Crayon dès sa sortie, ou vous avez déjà accès à la bêta et rencontrez un souci en partie&nbsp;?
       <div class="callout-actions">
         <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf6p_psghPHEy4A4xnV7t_6rTpC3UV9AHQzsatA2OvcgzBZ4w/" target="_blank" rel="noopener">Être prévenu·e de la sortie</a>
-        <a class="callout-link" href="support.html">Accéder à l’assistance →</a>
+        <a class="callout-link" href="support.html">Accéder à l'assistance →</a>
       </div>
     </div>
 
