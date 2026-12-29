@@ -432,3 +432,98 @@ footer {
     width: 100%;
   }
 }
+
+/* --- Héros, CTA et bandeau de réassurance --- */
+.hero {
+  margin-bottom: 2rem;
+}
+
+.hero-lead {
+  margin: 0;
+  font-size: 1.04rem;
+}
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.cta-row .btn,
+.cta-row .btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0;
+  padding: 0.7rem 1.2rem;
+  border-radius: 10px;
+  font-size: 0.96rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.cta-row .btn-secondary {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.cta-row .btn-secondary:hover {
+  border-color: var(--text);
+  text-decoration: none;
+}
+
+.appstore-badge img {
+  height: 44px;
+  width: auto;
+  display: block;
+}
+
+.trust-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.trust-bar li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0;
+}
+
+.trust-bar li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--yellow);
+  flex-shrink: 0;
+}
+
+/* --- Actions dans l'encadré de bas de page --- */
+.callout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  margin-top: 0.9rem;
+}
+
+.callout-actions .btn {
+  margin-top: 0;
+}
+
+.callout-link {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
