@@ -527,3 +527,80 @@ footer {
   font-size: 0.95rem;
 }
 
+/* --- Hiérarchie mobile & bannière --- */
+.hero + .banner {
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    margin-bottom: 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: 1.75rem;
+    line-height: 1.18;
+    margin-top: 0.25rem;
+  }
+
+  .cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cta-row .btn,
+  .cta-row .btn-secondary {
+    width: 100%;
+  }
+
+  .trust-bar {
+    gap: 0.4rem 1rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* --- Cartes de fonctionnalités avec pastilles --- */
+.feature-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-card h3 {
+  margin: 0.85rem 0 0.4rem;
+}
+
+.feature-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.feature-icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+.feature-icon-1 {
+  background: var(--yellow);
+  color: #1c1c1e;
+}
+
+.feature-icon-2 {
+  background: var(--coral);
+  color: #ffffff;
+}
+
+.feature-icon-3 {
+  background: var(--text);
+  color: var(--bg);
+}
