@@ -420,7 +420,7 @@ line-height: 1.2;
 
 @media (prefers-color-scheme: dark) {
   .cw-block {
-    background: #09090b;
+    background: #000000;
     border: 1px solid var(--border);
   }
 }
