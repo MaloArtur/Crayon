@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page introuvable — Crayon</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="/crayon/assets/icon.png" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/png" href="/crayon/assets/icon-dark.png" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" href="/crayon/assets/icon.png">
+  <meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#181614" media="(prefers-color-scheme: dark)">
+  <script>
+    (() => {
+      try {
+        const t = localStorage.getItem('crayon.nuancier');
+        if (t && ['mer', 'herbe', 'terminal', 'royal'].includes(t)) document.documentElement.setAttribute('data-nuancier', t);
+      } catch {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/crayon/style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="/crayon/">
+        <picture>
+          <source srcset="/crayon/assets/icon-dark.png" media="(prefers-color-scheme: dark)">
+          <img src="/crayon/assets/icon.png" alt="Icône Crayon" width="28" height="28">
+        </picture>
+        <span>Crayon</span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <a href="/crayon/">Accueil</a>
+        <a href="/crayon/support.html">Assistance</a>
+        <a href="/crayon/confidentialite.html">Confidentialité</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="card" style="text-align: center; padding: 2.75rem 1.5rem; margin-top: 1rem;">
+      <div aria-hidden="true" style="display: inline-grid; grid-template-columns: repeat(3, 46px); gap: 8px; margin-bottom: 1.5rem;">
+        <span style="display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 10px; background: var(--block); color: #f3ede2; font-weight: 800; font-size: 1.25rem; border: 1px solid var(--border);">4</span>
+        <span style="display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 10px; background: var(--accent-bg); border: 1.5px solid var(--gold); color: var(--text); font-weight: 800; font-size: 1.25rem;">0</span>
+        <span style="display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 10px; background: var(--block); color: #f3ede2; font-weight: 800; font-size: 1.25rem; border: 1px solid var(--border);">4</span>
+      </div>
+      <h1>Oups, cette case est vide&nbsp;!</h1>
+      <p class="hero-lead" style="margin: 0 auto 1.5rem;">
+        L'adresse demandée n'existe pas ou a été déplacée. Vous pouvez revenir à l'accueil ou tenter directement la minigrille de mots croisés.
+      </p>
+      <div class="cta-row" style="justify-content: center;">
+        <a class="btn" href="/crayon/#mini-grille">Essayer la minigrille</a>
+        <a class="btn-secondary" href="/crayon/">Retour à l'accueil</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026-2027 Crayon</span>
+    <span>
+      <a href="/crayon/">Accueil</a> ·
+      <a href="/crayon/support.html">Assistance</a> ·
+      <a href="/crayon/confidentialite.html">Politique de confidentialité</a>
+      <!-- · <a href="/crayon/assets/crayon-dossier-presse.zip">Dossier presse</a> -->
+    </span>
+  </footer>
+</body>
+</html>
