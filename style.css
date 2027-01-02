@@ -14,7 +14,7 @@
   --accent: #c25233;
   --accent-strong: #b44628;
   --accent-fg: #fffdf8;
-  --gold: #a87614;
+  --gold: #855a0a;
   --sage: #2f6f4e;
   --sage-soft: #dfefe5;
   --accent-bg: #f8edcf;
@@ -646,11 +646,6 @@ footer {
   transform: translateY(-2px);
 }
 
-.gallery-hint {
-  margin: 0.6rem 0 0;
-  font-size: 0.85rem;
-  color: var(--muted);
-}
 
 @media (max-width: 640px) {
   .gallery {
@@ -1152,3 +1147,5 @@ footer {
     transition: none !important;
   }
 }
+
+.preview-video { max-width: 100%; height: auto; border-radius: 20px; }
