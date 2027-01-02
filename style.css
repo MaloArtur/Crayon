@@ -55,7 +55,7 @@
   --accent: #c45224;
   --accent-strong: #b8491d;
   --accent-fg: #f8fcfe;
-  --gold: #9a6e18;
+  --gold: #805a10;
   --sage: #1e7e8c;
   --sage-soft: #d6eef0;
   --accent-bg: #f7ecce;
@@ -72,7 +72,7 @@
   --accent: #bc452c;
   --accent-strong: #ae3f27;
   --accent-fg: #f8fcf9;
-  --gold: #976e0e;
+  --gold: #7d590a;
   --sage: #236b4b;
   --sage-soft: #d4ece0;
   --accent-bg: #f6eccb;
@@ -89,7 +89,7 @@
   --accent: #157a52;
   --accent-strong: #116645;
   --accent-fg: #fafcfa;
-  --gold: #9c6a0e;
+  --gold: #80550a;
   --sage: #1e7a6a;
   --sage-soft: #d2ece4;
   --accent-bg: #f7ecce;
@@ -106,7 +106,7 @@
   --accent: #ae3629;
   --accent-strong: #9e2f23;
   --accent-fg: #fffdf6;
-  --gold: #96660e;
+  --gold: #80550a;
   --sage: #3a6b4c;
   --sage-soft: #dfece2;
   --accent-bg: #f7e9c4;
@@ -905,9 +905,8 @@ footer {
 }
 
 .cw-cell:focus {
-  outline: none;
   border-color: var(--accent);
-  background: var(--accent-bg);
+  box-shadow: 0 0 0 2px var(--accent);
 }
 
 .cw-cell.is-word {
@@ -1164,7 +1163,7 @@ footer {
   }
 }
 
-.cw-cell.is-active-word:not(.is-word):not(.is-ok):not(.is-err) {
+.cw-cell.is-active-word:not(.is-word):not(.is-ok):not(.is-err):not(:focus) {
   background: var(--accent-bg);
   border-color: var(--gold);
 }
