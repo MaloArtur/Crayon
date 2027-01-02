@@ -1149,3 +1149,55 @@ footer {
 }
 
 .preview-video { max-width: 100%; height: auto; border-radius: 20px; }
+
+/* --- Améliorations minigrille (aide mobile, mot actif, définitions cliquables, partage) --- */
+.cw-hint-mobile {
+  display: none;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .cw-hint-desktop {
+    display: none;
+  }
+  .cw-hint-mobile {
+    display: inline;
+  }
+}
+
+.cw-cell.is-active-word:not(.is-word):not(.is-ok):not(.is-err) {
+  background: var(--accent-bg);
+  border-color: var(--gold);
+}
+
+.cw-clues li[data-word] {
+  cursor: pointer;
+  padding: 0.18rem 0.45rem;
+  margin-left: -0.45rem;
+  border-radius: 6px;
+}
+
+.cw-clues li[data-word]:hover {
+  background: var(--surface-muted);
+}
+
+.cw-clues li.is-active-clue:not(.is-done) {
+  background: var(--accent-bg);
+  color: var(--text);
+}
+
+.cw-clues li[data-word]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.cw-win-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cw-win-actions .btn-secondary {
+  padding: 0.5rem 0.9rem;
+  font-size: 0.88rem;
+}
