@@ -52,11 +52,11 @@
   --text: #0e2738;
   --muted: #426174;
   --border: #b9d2df;
-  --accent: #c45224;
+  --accent: #c04e20;
   --accent-strong: #b8491d;
   --accent-fg: #f8fcfe;
   --gold: #805a10;
-  --sage: #1e7e8c;
+  --sage: #186a76;
   --sage-soft: #d6eef0;
   --accent-bg: #f7ecce;
   --block: #112e42;
@@ -90,7 +90,7 @@
   --accent-strong: #116645;
   --accent-fg: #fafcfa;
   --gold: #80550a;
-  --sage: #1e7a6a;
+  --sage: #186a5c;
   --sage-soft: #d2ece4;
   --accent-bg: #f7ecce;
   --block: #0e1c15;
@@ -138,7 +138,7 @@
     --text: #f6f2e6;
     --muted: #b5cbbd;
     --border: #2a6050;
-    --accent: #f0765c;
+    --accent: #f4866e;
     --accent-strong: #f0765c;
     --accent-fg: #102e26;
     --gold: #f2be2e;
@@ -905,6 +905,7 @@ footer {
 }
 
 .cw-cell:focus {
+  outline: none;
   border-color: var(--accent);
   box-shadow: 0 0 0 2px var(--accent);
 }
